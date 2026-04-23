@@ -1,0 +1,51 @@
+/* ===== NOTIFICATION STYLES ===== */
+
+.notification {
+  position: fixed !important;
+  top: 20px !important;
+  right: 20px !important;
+  padding: 15px 20px !important;
+  border-radius: 8px !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  z-index: 99999 !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  transition: all 0.3s ease !important;
+
+  &-success {
+    background: #10b981 !important;
+    color: white !important;
+  }
+
+  &-error {
+    background: #ef4444 !important;
+    color: white !important;
+  }
+
+  &-info {
+    background: #3b82f6 !important;
+    color: white !important;
+  }
+
+  &-visible {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    animation: notificationSlideIn 0.3s ease;
+  }
+}
+
+@keyframes notificationSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(400px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+

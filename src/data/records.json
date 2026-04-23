@@ -1,0 +1,16 @@
+[
+  {
+    "clientName": "Иван",
+    "clientPhone": "89123456789",
+    "clientEmail": "ex@mail.ru",
+    "carModel": "Nissan Laurel",
+    "selectedService": "Диагностика автомобиля",
+    "date": "2026-02-26",
+    "time": "13:00",
+    "comments": "что-то стучит из-под двигателя",
+    "service": "Диагностика автомобиля",
+    "total": 1200,
+    "id": 1771445176257,
+    "createdAt": "2026-02-18T20:06:16.257Z"
+  }
+]
